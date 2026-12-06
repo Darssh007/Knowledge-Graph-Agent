@@ -237,5 +237,3 @@ Implemented: all of sections A-H of the brief (upload, text processing, entities
 ## 20. Future enhancements
 OCR for scanned PDFs · embeddings-based entity matching · coreference resolution ("she" → Priya) · persistent graph database (Neo4j) · relationship confidence calibration · multi-language support · feedback loop to correct entities · integration with L1-07 and L2-11 (see `docs/INTEGRATION.md`).
 
-## 21. Interview explanation
-See **`docs/INTERVIEW_GUIDE.md`** for a plain-language walk-through of every module and likely interview questions.
