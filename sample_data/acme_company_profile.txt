@@ -1,0 +1,9 @@
+Orbit Analytics Pvt Ltd - Company Profile
+
+Orbit Analytics Pvt Ltd is a data and AI consulting company headquartered in Pune, India. Orbit Analytics was founded in 2015 by Dr. Priya Sharma, the CEO of the company. The company also has an office in Bengaluru.
+
+Rahul Verma works for Orbit Analytics and specializes in machine learning. Anita Rao joined Orbit Analytics in 2019 and leads the data engineering team. CTO Karan Mehta is based in Mumbai and knows cloud computing.
+
+The engineering team uses Python, PostgreSQL and Docker to build data pipelines. Orbit Analytics also uses Apache Spark and Tableau for large-scale reporting.
+
+In March 2023, Orbit Analytics launched Insight Lens, an analytics product developed with Google Cloud. Insight Lens was built by Rahul Verma and Anita Rao.
